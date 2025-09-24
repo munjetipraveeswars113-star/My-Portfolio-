@@ -1,3 +1,6 @@
+Live deployment link->https://munjetipraveeswars113-star.github.io/My-Portfolio-/
+Repository link->https://github.com/munjetipraveeswars113-star/My-Portfolio-.git
+
 # Personal Portfolio Website 🌐
 
 This is a simple personal portfolio website built with **HTML, CSS, and JavaScript**.  
@@ -45,3 +48,4 @@ If you’d like to connect, feel free to reach out via the **Contact form** on t
 ---
 
 © 2025 Prave | Learning, Coding & Having Fun in B.Tech 😎☕
+
